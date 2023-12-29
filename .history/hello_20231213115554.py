@@ -1,2 +1,0 @@
-#Hola Mundo comentario
-print() 
